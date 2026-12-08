@@ -1,0 +1,10 @@
+FOOD FESTIVAL 2026
+
+Stall 1: Pizza Corner
+Items: Cheese Pizza, Veg Pizza
+
+Stall 2: Dosa House
+Items: Masala Dosa, Mysore Dosa
+
+Stall 3: Sweet Treats
+Items: Brownie, Ice Cream
